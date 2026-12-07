@@ -328,7 +328,7 @@ function renderSvg(s, ghfind, mode) {
 
   ${pixels(PIX.hat, 28, 22, 6, { '#': t.hat, '*': t.star, b: t.band })}
   <text x="114" y="48" font-family="${MONO}" font-size="19" font-weight="700" fill="${t.fg}">${escapeXml(s.login)}</text>
-  <text x="114" y="70" font-family="${MONO}" font-size="12" font-weight="600" fill="${t.hat}">Lv.${lvl} · AI Wizard</text>
+  <text x="114" y="70" font-family="${MONO}" font-size="12" font-weight="600" fill="${t.hat}">Lv.${lvl}</text>
   <text x="114" y="88" font-family="${MONO}" font-size="11" fill="${t.muted}">class: full-stack</text>
 
   <text x="28" y="132" font-family="${MONO}" font-size="11" font-weight="700" letter-spacing="0.06em" fill="${t.muted}">${barLabel}</text>
