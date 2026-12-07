@@ -30,10 +30,9 @@
 ### 📈 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=naivezip&show_icons=true&theme=github_dark&hide_border=true" height="150" alt="naivezip stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=naivezip&layout=compact&theme=github_dark&hide_border=true" height="150" alt="top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=naivezip&theme=github_dark&hide_border=true" alt="streak stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img src="./assets/stats-light.svg" alt="naivezip's GitHub Statistics" />
+  </picture>
 </p>
