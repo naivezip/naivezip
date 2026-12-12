@@ -1,13 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-light.svg" alt="Hi there, I'm naivezip" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-wizard-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-wizard-light.svg" />
-    <img src="./assets/stats-wizard-light.svg" alt="naivezip's Wizard Sheet" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-hero-light.svg" />
+    <img src="./assets/stats-hero-light.svg" alt="Hi there, I'm naivezip" />
   </picture><br />
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-metrics-dark.svg" />
