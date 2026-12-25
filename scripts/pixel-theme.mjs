@@ -18,6 +18,7 @@ export const PALETTE = {
     chipBg: '#F6F8FA',
     chipBorder: '#D0D7DE',
     secBorder: '#C9D1DB',
+    page: '#E6EAF0',
     online: '#1A7F37',
   },
   dark: {
@@ -37,6 +38,7 @@ export const PALETTE = {
     chipBg: '#161C2E',
     chipBorder: '#2D374C',
     secBorder: '#2A3347',
+    page: '#CBD5E1',
     online: '#3FB950',
   },
 };
